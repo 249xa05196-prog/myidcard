@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Creator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Quiz Creator</h1>
+        <p>Create and share your own quiz!</p>
+
+        <div id="creator">
+            <h2>Create Your Quiz</h2>
+
+            <input type="text" id="quizTitle"
+                placeholder="Enter Quiz Title">
+
+            <div id="questionList"></div>
+
+            <button onclick="addQuestion()">+ Add Question</button>
+            <button onclick="generateLink()">Generate Quiz Link</button>
+
+            <div id="linkBox" class="hidden">
+                <h3>Your Quiz Link</h3>
+                <input type="text" id="quizLink" readonly>
+                <button onclick="copyLink()">Copy Link</button>
+            </div>
+        </div>
+
+        <div id="quizPage" class="hidden">
+            <h2 id="displayTitle"></h2>
+            <div id="quizQuestions"></div>
+            <button onclick="submitQuiz()">Submit Quiz</button>
+        </div>
+
+        <div id="result" class="hidden">
+            <h2>Quiz Result</h2>
+            <h3 id="marks"></h3>
+            <h3 id="percentage"></h3>
+            <button onclick="location.reload()">Back to Home</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

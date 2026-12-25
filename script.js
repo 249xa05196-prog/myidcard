@@ -152,7 +152,7 @@ document.getElementById("downloadBtn").addEventListener("click", function() {
         ctx.textAlign = "center";
         ctx.font = "bold 20px Arial";
         ctx.fillText(
-            "",
+            "SAMPLE - NOT OFFICIAL IDENTIFICATION",
             500, 555
         );
 
